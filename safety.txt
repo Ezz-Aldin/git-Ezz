@@ -1,2 +1,3 @@
 REMEMBER 
 always safety first 
+then you can think of production
